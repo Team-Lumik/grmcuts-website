@@ -1,9 +1,12 @@
 import styles from './page.module.css'
+import { pageMetadata } from '@/lib/discovery'
 import { MapPin, Phone, Mail, Instagram, Twitter } from 'lucide-react'
+
+export const metadata = pageMetadata('contact', 'Get In Touch | GRMCUTS', 'Premium grooming services in Manassas, VA. Sharp cuts, clean finish, and a chill atmosphere.')
 
 export default function ContactPage() {
     return (
-        <div className="container">
+        <div className="container pt-8 md:pt-12 lg:pt-24">
             <div className={styles.header}>
                 <h1 className={styles.title}>Get In Touch</h1>
                 <p className={styles.subtitle}>Visit our studio or drop us a message.</p>

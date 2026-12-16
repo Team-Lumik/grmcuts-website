@@ -1,6 +1,9 @@
 import Link from 'next/link'
+import { pageMetadata, BusinessGraph } from '@/lib/discovery'
 import styles from './page.module.css'
 import { Check } from 'lucide-react'
+
+export const metadata = pageMetadata('services', 'Our Services | GRMCUTS', 'Precision cuts, classic styles, and premium grooming.')
 
 interface ServiceItem {
     id: string
@@ -19,7 +22,8 @@ export default function ServicesPage() {
     const services = SERVICES
 
     return (
-        <div className="container">
+        <div className="container pt-8 md:pt-12 lg:pt-24">
+            <BusinessGraph services={services} />
             <div className={styles.header}>
                 <h1 className={styles.title}>Our Services</h1>
                 <p className={styles.subtitle}>Precision cuts, classic styles, and premium grooming.</p>
@@ -27,7 +31,7 @@ export default function ServicesPage() {
 
             <div className={styles.grid}>
                 {services.map((service) => (
-                    <div key={service.id} className={styles.card}>
+                    <div id={`service-${service.id}`} key={service.id} className={styles.card}>
                         <div className={styles.cardHeader}>
                             <h2 className={styles.cardTitle}>{service.name}</h2>
                             <span className={styles.price}>${service.price}</span>

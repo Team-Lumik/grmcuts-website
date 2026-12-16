@@ -13,6 +13,7 @@ export function Footer() {
                             <Image
                                 src="/images/logo-transparent.png"
                                 alt="GrmCutz Logo"
+                                sizes="40px"
                                 fill
                                 className="object-contain object-left"
                             />
@@ -37,9 +38,9 @@ export function Footer() {
                     <div className="space-y-4">
                         <h4 className="text-lg font-bold text-white">Navigate</h4>
                         <ul className="space-y-2">
-                            <li><Link href="#gallery" className="text-gray-400 hover:text-white transition-colors">Gallery</Link></li>
-                            <li><Link href="#services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
-                            <li><Link href="#reviews" className="text-gray-400 hover:text-white transition-colors">Reviews</Link></li>
+                            <li><Link href="/#gallery" className="text-gray-400 hover:text-white transition-colors">Gallery</Link></li>
+                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
+                            <li><Link href="/#reviews" className="text-gray-400 hover:text-white transition-colors">Reviews</Link></li>
                             <li>
                                 <a
                                     href="https://booksy.com/en-us/1437938_grmcuts_barber-shop_38420_manassas#ba_s=seo"

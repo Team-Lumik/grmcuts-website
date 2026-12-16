@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/Button'
 
 export function Hero() {
     return (
-        <section className="relative h-[100dvh] w-full overflow-hidden bg-black">
+        <section className="relative min-h-[100dvh] w-full overflow-hidden bg-black">
             {/* 1. Cinematic Video Background */}
             <div className="absolute inset-0 z-0 select-none">
                 <video
@@ -14,7 +14,7 @@ export function Hero() {
                     playsInline
                     className="object-cover object-center w-full h-full"
                 >
-                    <source src="/videos/hero.mp4" type="video/mp4" />
+                    <source src="/videos/hero-490e0993.mp4" type="video/mp4" />
                 </video>
 
                 {/* 2. Cinematic Overlays */}
@@ -31,8 +31,8 @@ export function Hero() {
             </div>
 
             {/* 3. Hero Content */}
-            <div className="relative z-10 h-full flex flex-col justify-center items-center text-center px-4">
-                <div className="animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200 gap-8 flex flex-col items-center">
+            <div className="relative z-10 min-h-[100dvh] py-[96px] md:py-[120px] lg:py-[160px] flex flex-col justify-center items-center text-center px-4">
+                <div className="animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200 max-w-full gap-[min(32px,4vh)] flex flex-col items-center">
 
                     {/* Location Badge */}
                     <div className="mb-4">
@@ -42,7 +42,7 @@ export function Hero() {
                     </div>
 
                     {/* Main Headline */}
-                    <h1 className="font-serif text-6xl md:text-8xl lg:text-9xl font-bold text-white tracking-tight uppercase leading-[0.9]">
+                    <h1 className="font-serif text-[min(3.75rem,16vw)] md:text-[min(6rem,14vw)] lg:text-[min(8rem,11vw)] font-bold text-white tracking-tight uppercase leading-[0.9]">
                         Precision<span className="text-primary">.</span><br />
                         Defined<span className="text-primary">.</span>
                     </h1>
@@ -54,7 +54,7 @@ export function Hero() {
                     </p>
 
                     {/* CTAs */}
-                    <div className="flex flex-col md:flex-row items-center gap-6 mt-10 w-full md:w-auto">
+                    <div className="flex flex-col md:flex-row items-center gap-6 mt-[min(40px,5vh)] w-full md:w-auto">
                         <Button
                             href="https://booksy.com/en-us/1437938_grmcuts_barber-shop_38420_manassas#ba_s=seo"
                             external
