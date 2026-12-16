@@ -74,7 +74,7 @@ export function Hero() {
             </div>
 
             {/* Scroll Indicator */}
-            <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce duration-[2000ms] text-white/30">
+            <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce motion-reduce:animate-none duration-[2000ms] text-white/30">
                 <div className="w-[1px] h-12 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
             </div>
         </section>

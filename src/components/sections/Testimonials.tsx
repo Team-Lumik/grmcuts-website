@@ -40,12 +40,13 @@ export function Testimonials() {
                 </div>
 
                 {/* Infinite Carousel Container */}
-                <div className="flex overflow-hidden group">
-                    <div className="flex gap-6 animate-scroll hover:[animation-play-state:paused] py-4">
+                <div className="flex overflow-hidden group motion-reduce:justify-center">
+                    <div className="flex gap-6 animate-scroll hover:[animation-play-state:paused] py-4 motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:w-full motion-reduce:px-4">
                         {scrollingReviews.map((review, index) => (
                             <div
                                 key={index}
-                                className="flex-shrink-0 w-[350px] md:w-[450px] bg-black/40 backdrop-blur-md border border-white/5 p-10 rounded-xl shadow-2xl transition-all duration-500 hover:border-primary/20 hover:bg-black/60"
+                                aria-hidden={index >= reviews.length || undefined}
+                                className={`${index >= reviews.length ? 'motion-reduce:hidden ' : ''}flex-shrink-0 w-[350px] md:w-[450px] motion-reduce:max-w-full bg-black/40 backdrop-blur-md border border-white/5 p-10 rounded-xl shadow-2xl transition-all duration-500 hover:border-primary/20 hover:bg-black/60`}
                             >
                                 <div className="flex gap-1 text-primary mb-6">
                                     {[...Array(5)].map((_, i) => (
