@@ -13,6 +13,7 @@ export function Footer() {
                             <Image
                                 src="/images/logo-transparent.png"
                                 alt="GrmCutz Logo"
+                                sizes="40px"
                                 fill
                                 className="object-contain object-left"
                             />
@@ -35,11 +36,11 @@ export function Footer() {
 
                     {/* Quick Links */}
                     <div className="space-y-4">
-                        <h4 className="text-lg font-bold text-white">Navigate</h4>
+                        <h2 className="text-lg font-bold text-white">Navigate</h2>
                         <ul className="space-y-2">
-                            <li><Link href="#gallery" className="text-gray-400 hover:text-white transition-colors">Gallery</Link></li>
-                            <li><Link href="#services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
-                            <li><Link href="#reviews" className="text-gray-400 hover:text-white transition-colors">Reviews</Link></li>
+                            <li><Link href="/#gallery" className="text-gray-400 hover:text-white transition-colors">Gallery</Link></li>
+                            <li><Link href="/#services" className="text-gray-400 hover:text-white transition-colors">Services</Link></li>
+                            <li><Link href="/#reviews" className="text-gray-400 hover:text-white transition-colors">Reviews</Link></li>
                             <li>
                                 <a
                                     href="https://booksy.com/en-us/1437938_grmcuts_barber-shop_38420_manassas#ba_s=seo"
@@ -55,7 +56,7 @@ export function Footer() {
 
                     {/* Location */}
                     <div className="space-y-4">
-                        <h4 className="text-lg font-bold text-white">Location</h4>
+                        <h2 className="text-lg font-bold text-white">Location</h2>
                         <address className="not-italic text-gray-400 flex flex-col gap-2">
                             <div className="flex items-start gap-3">
                                 <MapPin size={20} className="text-primary shrink-0 mt-1" />
